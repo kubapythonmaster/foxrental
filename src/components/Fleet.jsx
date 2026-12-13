@@ -1,13 +1,13 @@
-import { BUS_PHOTOS, CAR_PHOTOS } from '../data/gallery'
+import { CAR_PHOTOS, DOSTAWCZE_PHOTOS } from '../data/gallery'
 import CategorySlider from './CategorySlider'
 
 const BLOCKS = [
   {
-    id: 'busy',
-    tag: '01 · Busy',
-    title: 'Wynajem busów',
-    lead: 'Busy osobowe i dostawcze — Crafter, Sprinter, Kangoo.',
-    photos: BUS_PHOTOS,
+    id: 'dostawcze',
+    tag: '01 · Dostawcze',
+    title: 'Wynajem dostawczych',
+    lead: 'Busy i vany dostawcze — Crafter, Sprinter, Kangoo.',
+    photos: DOSTAWCZE_PHOTOS,
   },
   {
     id: 'osobowe',
@@ -24,10 +24,10 @@ export default function Fleet() {
       <div className="container">
         <div className="gallery__intro reveal">
           <p className="eyebrow">Flota · wynajem</p>
-          <h2 className="section-title">Busy i auta osobowe</h2>
+          <h2 className="section-title">Dostawcze i osobowe</h2>
           <p className="section-lead">
-            Dwa osobne slidery: najpierw busy, potem osobowe. Transport na lawecie jest poniżej, w
-            sekcji Transport.
+            Najpierw dostawcze, potem osobno osobowe — dwa slidery. Transport na lawecie jest
+            poniżej.
           </p>
         </div>
 

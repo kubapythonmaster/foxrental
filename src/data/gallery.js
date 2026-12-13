@@ -79,8 +79,8 @@ export const TRANSPORT_PHOTOS = [
   },
 ]
 
-/** Tylko busy i dostawcze — bez lawet i osobowych */
-export const BUS_PHOTOS = [
+/** Tylko busy / dostawcze — bez osobowych i lawet */
+export const DOSTAWCZE_PHOTOS = [
   {
     src: asset('images/transport/transport-04.jpg'),
     alt: 'Bus dostawczy Volkswagen Crafter Foxrental',
@@ -88,18 +88,8 @@ export const BUS_PHOTOS = [
   },
   {
     src: asset('images/transport/transport-09.jpg'),
-    alt: 'Busy Foxrental — czerwony i szary Crafter',
-    caption: 'Busy dostawcze',
-  },
-  {
-    src: asset('images/bus-blue.jpg'),
-    alt: 'Bus osobowy 8–9 miejsc Foxrental',
-    caption: 'Bus 8–9 osobowy',
-  },
-  {
-    src: asset('images/hero/hero-bus.jpg'),
-    alt: 'Bus osobowy Foxrental',
-    caption: 'Busy osobowe',
+    alt: 'Busy dostawcze Foxrental — czerwony i szary Crafter',
+    caption: 'Crafter dostawcze',
   },
   {
     src: asset('images/vans-sunset.jpg'),
@@ -108,8 +98,18 @@ export const BUS_PHOTOS = [
   },
   {
     src: asset('images/hero/hero-vans.jpg'),
-    alt: 'Rząd busów Foxrental',
-    caption: 'Flota busów',
+    alt: 'Rząd busów dostawczych Foxrental',
+    caption: 'Flota dostawcza',
+  },
+  {
+    src: asset('images/bus-blue.jpg'),
+    alt: 'Bus dostawczy / 8–9 miejsc Foxrental',
+    caption: 'Bus dostawczy',
+  },
+  {
+    src: asset('images/hero/hero-bus.jpg'),
+    alt: 'Bus Foxrental',
+    caption: 'Bus',
   },
   {
     src: asset('images/kangoo-branded.jpg'),
@@ -124,11 +124,11 @@ export const BUS_PHOTOS = [
   {
     src: asset('images/hero/hero-kangoo.jpg'),
     alt: 'Renault Kangoo na wynajem',
-    caption: 'Dostawcze mniejsze',
+    caption: 'Kangoo dostawczy',
   },
 ]
 
-/** Tylko samochody osobowe — bez busów i lawet */
+/** Tylko samochody osobowe — bez dostawczych i lawet */
 export const CAR_PHOTOS = [
   {
     src: asset('images/transport/transport-06.jpg'),
@@ -171,3 +171,6 @@ export const CAR_PHOTOS = [
     caption: 'Flota osobowa',
   },
 ]
+
+/** @deprecated alias — używaj DOSTAWCZE_PHOTOS */
+export const BUS_PHOTOS = DOSTAWCZE_PHOTOS
