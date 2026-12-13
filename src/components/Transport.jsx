@@ -1,5 +1,5 @@
 import { TRANSPORT_PHOTOS } from '../data/gallery'
-import PhotoGallery from './PhotoGallery'
+import CategorySlider from './CategorySlider'
 
 const POINTS = [
   {
@@ -30,10 +30,10 @@ export default function Transport({ phoneHref }) {
       <div className="container">
         <div className="transport__intro reveal">
           <p className="eyebrow">Transport</p>
-          <h2 className="section-title">Auta na lawecie i transport</h2>
+          <h2 className="section-title">Auta na lawecie</h2>
           <p className="section-lead">
-            Tu tylko transport — pojazdy i maszyny na lawecie. Wynajem busów i osobowych jest w
-            sekcji Flota.
+            Slider tylko ze zdjęć transportu — pojazdy i maszyny na lawecie. Busy i osobowe są w
+            Flocie.
           </p>
         </div>
 
@@ -48,7 +48,7 @@ export default function Transport({ phoneHref }) {
         </div>
 
         <div className="reveal reveal-delay-2">
-          <PhotoGallery photos={TRANSPORT_PHOTOS} />
+          <CategorySlider photos={TRANSPORT_PHOTOS} label="Transport — auta na lawecie" />
         </div>
 
         <div className="transport__cta reveal">

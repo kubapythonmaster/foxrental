@@ -1166,6 +1166,13 @@
   color: #0a0b0f;
 }
 
+.fleet-tabs__lead {
+  color: var(--muted);
+  font-size: 1rem;
+  margin: -0.35rem 0 1.35rem;
+  max-width: 48ch;
+}
+
 .gallery-slider {
   gap: 1rem;
   display: grid;
