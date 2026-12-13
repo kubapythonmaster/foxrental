@@ -3,8 +3,8 @@ import { asset } from '../asset'
 
 const LINKS = [
   { href: '#uslugi', label: 'Usługi' },
-  { href: '#dlaczego', label: 'Dlaczego my' },
   { href: '#flota', label: 'Flota' },
+  { href: '#transport', label: 'Transport' },
   { href: '#faq', label: 'FAQ' },
   { href: '#kontakt', label: 'Kontakt' },
 ]

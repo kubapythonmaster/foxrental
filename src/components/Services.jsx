@@ -19,8 +19,9 @@ const SERVICES = [
   },
   {
     num: '04',
-    title: 'Przyczepy',
-    text: 'Przyczepy na dobę albo dłużej — dopasujemy sprzęt do ładunku.',
+    title: 'Transport',
+    text: 'Transport aut, maszyn i ładunków. Przeprowadzki i zestawy pod zlecenie.',
+    points: ['Pojazdy', 'Maszyny', 'Przeprowadzki'],
   },
   {
     num: '05',

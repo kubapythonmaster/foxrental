@@ -1,8 +1,9 @@
-# Foxrental
+# Foxrental.pl
 
-Strona wypożyczalni Foxrental — Vite + React.
+Strona wypożyczalni i transportu Foxrental — Vite + React.
 
-**Live:** https://kubapythonmaster.github.io/foxrental/
+**Live:** https://kubapythonmaster.github.io/foxrental/  
+**Domena:** foxrental.pl
 
 ```bash
 npm install

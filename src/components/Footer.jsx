@@ -9,8 +9,8 @@ export default function Footer({ phone, phoneHref }) {
             <img src={asset('images/logo-full.png')} alt="Foxrental" className="footer__logo" />
           </a>
           <p>
-            Wypożyczalnia busów, autolawet, dostawczych i osobowych. Pomoc drogowa i holowanie przy
-            kluczowych trasach.
+            foxrental.pl — wynajem busów, autolawet, dostawczych i osobowych. Transport, pomoc
+            drogowa i holowanie.
           </p>
         </div>
 
@@ -18,6 +18,7 @@ export default function Footer({ phone, phoneHref }) {
           <h3>Na stronie</h3>
           <a href="#uslugi">Usługi</a>
           <a href="#flota">Flota</a>
+          <a href="#transport">Transport</a>
           <a href="#faq">FAQ</a>
           <a href="#kontakt">Kontakt</a>
         </div>
@@ -26,7 +27,7 @@ export default function Footer({ phone, phoneHref }) {
           <h3>Oferta</h3>
           <p>Busy osobowe</p>
           <p>Dostawcze i osobowe</p>
-          <p>Autolawety i lawety</p>
+          <p>Autolawety i transport</p>
           <p>Pomoc drogowa</p>
         </div>
 
@@ -41,7 +42,7 @@ export default function Footer({ phone, phoneHref }) {
       </div>
 
       <div className="container footer__bottom">
-        <p>© {new Date().getFullYear()} Foxrental. Wypożyczalnia i pomoc drogowa.</p>
+        <p>© {new Date().getFullYear()} Foxrental.pl. Wypożyczalnia, transport i pomoc drogowa.</p>
         <a
           className="footer__credit"
           href="https://nocturagency.pl"

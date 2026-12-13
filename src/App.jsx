@@ -4,6 +4,7 @@ import Services from './components/Services'
 import Features from './components/Features'
 import MidCta from './components/MidCta'
 import Fleet from './components/Fleet'
+import Transport from './components/Transport'
 import Faq from './components/Faq'
 import Contact from './components/Contact'
 import Footer from './components/Footer'
@@ -32,6 +33,7 @@ export default function App() {
         <Services />
         <Features />
         <Fleet />
+        <Transport phoneHref={PHONE_HREF} />
         <MidCta phone={PHONE} phoneHref={PHONE_HREF} />
         <Faq />
         <Contact phone={PHONE} phoneHref={PHONE_HREF} />

@@ -3,29 +3,29 @@ import { asset } from '../asset'
 
 const SLIDES = [
   {
-    src: asset('images/hero/hero-fleet.jpg'),
-    alt: 'Flota Foxrental — autolaweta i busy dostawcze',
-    position: 'center 58%',
+    src: asset('images/transport/transport-09.jpg'),
+    alt: 'Flota Foxrental — busy dostawcze',
+    position: 'center 55%',
   },
   {
-    src: asset('images/hero/hero-laweta2.jpg'),
-    alt: 'Autolaweta Foxrental',
-    position: 'center 45%',
+    src: asset('images/transport/transport-08.jpg'),
+    alt: 'Autolaweta Foxrental z transportem',
+    position: 'center 50%',
+  },
+  {
+    src: asset('images/transport/transport-06.jpg'),
+    alt: 'Van Foxrental na wynajem',
+    position: 'center 48%',
+  },
+  {
+    src: asset('images/transport/transport-12.jpg'),
+    alt: 'Transport zestawem Foxrental',
+    position: 'center 52%',
   },
   {
     src: asset('images/hero/hero-bus.jpg'),
     alt: 'Bus osobowy 8–9 miejsc Foxrental',
     position: 'center 55%',
-  },
-  {
-    src: asset('images/hero/hero-focus.jpg'),
-    alt: 'Samochód osobowy Foxrental',
-    position: '72% center',
-  },
-  {
-    src: asset('images/hero/hero-vans.jpg'),
-    alt: 'Samochody dostawcze Foxrental',
-    position: 'center 48%',
   },
 ]
 

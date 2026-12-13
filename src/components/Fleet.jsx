@@ -3,14 +3,19 @@ import { asset } from '../asset'
 
 const PHOTOS = [
   {
-    src: asset('images/fleet-snow.jpg'),
-    alt: 'Flota Foxrental zimą — autolaweta i busy',
-    caption: 'Flota · autolaweta i dostawcze',
+    src: asset('images/transport/transport-09.jpg'),
+    alt: 'Flota vanów Foxrental',
+    caption: 'Busy dostawcze',
   },
   {
-    src: asset('images/autolaweta-berlingo.jpg'),
-    alt: 'Autolaweta i van Foxrental',
-    caption: 'Autolaweta · wynajem',
+    src: asset('images/transport/transport-06.jpg'),
+    alt: 'Van Foxrental na wynajem',
+    caption: 'Dostawcze',
+  },
+  {
+    src: asset('images/transport/transport-08.jpg'),
+    alt: 'Autolaweta Foxrental',
+    caption: 'Autolawety',
   },
   {
     src: asset('images/bus-blue.jpg'),
@@ -18,19 +23,14 @@ const PHOTOS = [
     caption: 'Busy 8–9 osobowe',
   },
   {
-    src: asset('images/kangoo-sunset.jpg'),
-    alt: 'Renault Kangoo Foxrental',
-    caption: 'Dostawcze · osobowe',
+    src: asset('images/transport/transport-03.jpg'),
+    alt: 'Samochód osobowy Foxrental',
+    caption: 'Osobowe',
   },
   {
-    src: asset('images/cars-field.jpg'),
-    alt: 'Samochody osobowe i dostawcze Foxrental',
-    caption: 'Osobowe i dostawcze',
-  },
-  {
-    src: asset('images/focus-winter.jpg'),
-    alt: 'Ford Focus na wynajem',
-    caption: 'Samochody osobowe',
+    src: asset('images/transport/transport-17.jpg'),
+    alt: 'Transport na lawecie',
+    caption: 'Transport',
   },
 ]
 
