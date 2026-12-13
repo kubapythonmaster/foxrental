@@ -1,15 +1,15 @@
 const SERVICES = [
   {
     num: '01',
-    title: 'Busy osobowe',
-    text: 'Busy 8–9 osobowe na wyjazd, event, firmę albo rodzinę. Krótko i długoterminowo.',
-    points: ['8–9 miejsc', 'Dobowo i dłużej', 'Bez zbędnych formalności'],
+    title: 'Dostawcze',
+    text: 'Busy i vany dostawcze — Crafter, Sprinter, Kangoo. Praca, przeprowadzka, trasa.',
+    points: ['Busy i vany', 'Dobowo i dłużej', 'Bez zbędnych formalności'],
   },
   {
     num: '02',
-    title: 'Dostawcze i osobowe',
-    text: 'Vany, dostawczaki i samochody osobowe do pracy, przeprowadzki i codziennej jazdy.',
-    points: ['Dostawcze', 'Osobowe', 'Elastyczny termin'],
+    title: 'Osobowe',
+    text: 'Samochody osobowe do codziennej jazdy, pracy i wyjazdów. Osobna flota od dostawczych.',
+    points: ['Focus, Škody i inne', 'Od 69 zł / doba', 'Elastyczny termin'],
   },
   {
     num: '03',
@@ -43,8 +43,7 @@ export default function Services() {
           <p className="eyebrow">Oferta</p>
           <h2 className="section-title">Wynajem i pomoc na drodze</h2>
           <p className="section-lead">
-            Od busa osobowego po autolawetę. Wynajem dobowy albo długoterminowy — oraz holowanie,
-            gdy coś stanie na trasie.
+            Dostawcze osobno, osobowe osobno — potem laweta, transport i pomoc na trasie.
           </p>
         </div>
 

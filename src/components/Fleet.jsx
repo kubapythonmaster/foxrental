@@ -24,10 +24,9 @@ export default function Fleet() {
       <div className="container">
         <div className="gallery__intro reveal">
           <p className="eyebrow">Flota · wynajem</p>
-          <h2 className="section-title">Dostawcze i osobowe</h2>
+          <h2 className="section-title">Dostawcze, potem osobowe</h2>
           <p className="section-lead">
-            Najpierw dostawcze, potem osobno osobowe — dwa slidery. Transport na lawecie jest
-            poniżej.
+            Najpierw jeden slider z dostawczymi. Zaraz pod nim — osobny slider tylko z osobowymi.
           </p>
         </div>
 
@@ -43,7 +42,7 @@ export default function Fleet() {
                 <h3 className="fleet-block__title">{block.title}</h3>
                 <p className="fleet-block__lead">{block.lead}</p>
               </div>
-              <CategorySlider photos={block.photos} label={block.title} />
+              <CategorySlider key={block.id} photos={block.photos} label={block.title} />
             </div>
           ))}
         </div>
