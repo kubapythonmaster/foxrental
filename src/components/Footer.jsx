@@ -1,0 +1,54 @@
+export default function Footer({ phone, phoneHref }) {
+  return (
+    <footer className="footer">
+      <div className="container footer__inner">
+        <div className="footer__brand">
+          <a href="#top" className="footer__logo-wrap">
+            <img src="/images/logo-full.png" alt="Foxrental" className="footer__logo" />
+          </a>
+          <p>
+            Wypożyczalnia busów, autolawet, dostawczych i osobowych. Pomoc drogowa i holowanie przy
+            kluczowych trasach.
+          </p>
+        </div>
+
+        <div>
+          <h3>Na stronie</h3>
+          <a href="#uslugi">Usługi</a>
+          <a href="#flota">Flota</a>
+          <a href="#faq">FAQ</a>
+          <a href="#kontakt">Kontakt</a>
+        </div>
+
+        <div>
+          <h3>Oferta</h3>
+          <p>Busy osobowe</p>
+          <p>Dostawcze i osobowe</p>
+          <p>Autolawety i lawety</p>
+          <p>Pomoc drogowa</p>
+        </div>
+
+        <div className="footer__contact">
+          <h3>Kontakt</h3>
+          <a href={phoneHref} className="phone-link">
+            {phone}
+          </a>
+          <p>Jarosław Lisek</p>
+          <p>A2, S3, S5, S11</p>
+        </div>
+      </div>
+
+      <div className="container footer__bottom">
+        <p>© {new Date().getFullYear()} Foxrental. Wypożyczalnia i pomoc drogowa.</p>
+        <a
+          className="footer__credit"
+          href="https://nocturagency.pl"
+          target="_blank"
+          rel="noreferrer"
+        >
+          Strona stworzona przez <strong>Noctura</strong>
+        </a>
+      </div>
+    </footer>
+  )
+}
