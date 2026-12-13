@@ -1,28 +1,29 @@
 import { useEffect, useState } from 'react'
+import { asset } from '../asset'
 
 const SLIDES = [
   {
-    src: '/images/hero/hero-fleet.jpg',
+    src: asset('images/hero/hero-fleet.jpg'),
     alt: 'Flota Foxrental — autolaweta i busy dostawcze',
     position: 'center 58%',
   },
   {
-    src: '/images/hero/hero-laweta2.jpg',
+    src: asset('images/hero/hero-laweta2.jpg'),
     alt: 'Autolaweta Foxrental',
     position: 'center 45%',
   },
   {
-    src: '/images/hero/hero-bus.jpg',
+    src: asset('images/hero/hero-bus.jpg'),
     alt: 'Bus osobowy 8–9 miejsc Foxrental',
     position: 'center 55%',
   },
   {
-    src: '/images/hero/hero-focus.jpg',
+    src: asset('images/hero/hero-focus.jpg'),
     alt: 'Samochód osobowy Foxrental',
     position: '72% center',
   },
   {
-    src: '/images/hero/hero-vans.jpg',
+    src: asset('images/hero/hero-vans.jpg'),
     alt: 'Samochody dostawcze Foxrental',
     position: 'center 48%',
   },

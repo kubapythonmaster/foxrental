@@ -1,10 +1,12 @@
+import { asset } from '../asset'
+
 export default function Footer({ phone, phoneHref }) {
   return (
     <footer className="footer">
       <div className="container footer__inner">
         <div className="footer__brand">
           <a href="#top" className="footer__logo-wrap">
-            <img src="/images/logo-full.png" alt="Foxrental" className="footer__logo" />
+            <img src={asset('images/logo-full.png')} alt="Foxrental" className="footer__logo" />
           </a>
           <p>
             Wypożyczalnia busów, autolawet, dostawczych i osobowych. Pomoc drogowa i holowanie przy

@@ -1,3 +1,5 @@
+import { asset } from '../asset'
+
 const FEATURES = [
   {
     num: '01',
@@ -25,7 +27,7 @@ export default function Features() {
   return (
     <section id="dlaczego" className="why">
       <div className="why__media">
-        <img src="/images/autolaweta-berlingo.jpg" alt="" loading="lazy" decoding="async" />
+        <img src={asset('images/autolaweta-berlingo.jpg')} alt="" loading="lazy" decoding="async" />
         <div className="why__media-copy reveal">
           <p className="eyebrow">Dlaczego Foxrental</p>
           <h2>Szybko. Prosto. Bez zbędnych formalności.</h2>

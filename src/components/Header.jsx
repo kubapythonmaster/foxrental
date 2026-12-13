@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react'
+import { asset } from '../asset'
 
 const LINKS = [
   { href: '#uslugi', label: 'Usługi' },
@@ -31,7 +32,7 @@ export default function Header({ phoneHref }) {
       <div className="container nav__inner">
         <a href="#top" className="nav__brand" onClick={() => setOpen(false)}>
           <span className="nav__logo-wrap">
-            <img src="/images/logo-full.png" alt="Foxrental" className="nav__logo" />
+            <img src={asset('images/logo-full.png')} alt="Foxrental" className="nav__logo" />
           </span>
         </a>
 

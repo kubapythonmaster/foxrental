@@ -1,8 +1,10 @@
+import { asset } from '../asset'
+
 export default function Contact({ phone, phoneHref }) {
   return (
     <section id="kontakt" className="section contact">
       <div className="contact__bg" aria-hidden="true">
-        <img src="/images/vans-sunset.jpg" alt="" loading="lazy" decoding="async" />
+        <img src={asset('images/vans-sunset.jpg')} alt="" loading="lazy" decoding="async" />
       </div>
       <div className="container contact__inner">
         <div className="contact__copy reveal">

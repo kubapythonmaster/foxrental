@@ -1,9 +1,11 @@
+import { asset } from '../asset'
+
 export default function MidCta({ phone, phoneHref }) {
   return (
     <section className="midcta" aria-labelledby="midcta-title">
       <div className="midcta__bg" aria-hidden="true">
         <img
-          src="/images/fleet-snow.jpg"
+          src={asset('images/fleet-snow.jpg')}
           alt=""
           loading="lazy"
           decoding="async"

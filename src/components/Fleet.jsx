@@ -1,33 +1,34 @@
 import { useEffect, useState } from 'react'
+import { asset } from '../asset'
 
 const PHOTOS = [
   {
-    src: '/images/fleet-snow.jpg',
+    src: asset('images/fleet-snow.jpg'),
     alt: 'Flota Foxrental zimą — autolaweta i busy',
     caption: 'Flota · autolaweta i dostawcze',
   },
   {
-    src: '/images/autolaweta-berlingo.jpg',
+    src: asset('images/autolaweta-berlingo.jpg'),
     alt: 'Autolaweta i van Foxrental',
     caption: 'Autolaweta · wynajem',
   },
   {
-    src: '/images/bus-blue.jpg',
+    src: asset('images/bus-blue.jpg'),
     alt: 'Bus osobowy Foxrental 8–9 miejsc',
     caption: 'Busy 8–9 osobowe',
   },
   {
-    src: '/images/kangoo-sunset.jpg',
+    src: asset('images/kangoo-sunset.jpg'),
     alt: 'Renault Kangoo Foxrental',
     caption: 'Dostawcze · osobowe',
   },
   {
-    src: '/images/cars-field.jpg',
+    src: asset('images/cars-field.jpg'),
     alt: 'Samochody osobowe i dostawcze Foxrental',
     caption: 'Osobowe i dostawcze',
   },
   {
-    src: '/images/focus-winter.jpg',
+    src: asset('images/focus-winter.jpg'),
     alt: 'Ford Focus na wynajem',
     caption: 'Samochody osobowe',
   },
