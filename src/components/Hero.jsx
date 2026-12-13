@@ -3,29 +3,29 @@ import { asset } from '../asset'
 
 const SLIDES = [
   {
-    src: asset('images/transport/transport-09.jpg'),
-    alt: 'Flota Foxrental — busy dostawcze',
-    position: 'center 55%',
-  },
-  {
-    src: asset('images/transport/transport-08.jpg'),
-    alt: 'Autolaweta Foxrental z transportem',
+    src: asset('images/transport/transport-02.jpg'),
+    alt: 'Transport auta na lawecie Foxrental',
     position: 'center 50%',
   },
   {
-    src: asset('images/transport/transport-06.jpg'),
-    alt: 'Van Foxrental na wynajem',
+    src: asset('images/transport/transport-09.jpg'),
+    alt: 'Busy dostawcze Foxrental',
+    position: 'center 55%',
+  },
+  {
+    src: asset('images/transport/transport-10.jpg'),
+    alt: 'Samochód osobowy Foxrental',
     position: 'center 48%',
   },
   {
-    src: asset('images/transport/transport-12.jpg'),
-    alt: 'Transport zestawem Foxrental',
-    position: 'center 52%',
+    src: asset('images/bus-blue.jpg'),
+    alt: 'Bus osobowy Foxrental',
+    position: 'center 55%',
   },
   {
-    src: asset('images/hero/hero-bus.jpg'),
-    alt: 'Bus osobowy 8–9 miejsc Foxrental',
-    position: 'center 55%',
+    src: asset('images/transport/transport-18.jpg'),
+    alt: 'Autolaweta Foxrental',
+    position: 'center 52%',
   },
 ]
 
@@ -62,20 +62,20 @@ export default function Hero({ phone, phoneHref }) {
         <div className="hero__content">
           <p className="hero__brand">
             <span />
-            Foxrental · wypożyczalnia
+            Foxrental.pl · wypożyczalnia
             <span />
           </p>
           <h1 className="hero__title">Wynajem busów, autolawet i aut</h1>
           <p className="hero__text">
-            Busy osobowe i dostawcze, autolawety, lawety i przyczepy. Krótko- lub długoterminowo.
-            Pomoc drogowa i holowanie przy A2, S3, S5, S11 — zadzwoń, na pewno się dogadamy.
+            Busy, osobowe, transport na lawecie i pomoc drogowa. Krótko- lub długoterminowo —
+            zadzwoń, na pewno się dogadamy.
           </p>
           <div className="hero__cta">
             <a className="btn btn-primary" href={phoneHref}>
               Zadzwoń: {phone}
             </a>
-            <a className="btn btn-ghost" href="#uslugi">
-              Zobacz ofertę
+            <a className="btn btn-ghost" href="#flota">
+              Zobacz flotę
             </a>
           </div>
         </div>

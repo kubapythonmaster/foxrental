@@ -1118,7 +1118,52 @@
 }
 
 .gallery__intro {
-  margin-bottom: clamp(2.25rem, 4.5vw, 3rem);
+  margin-bottom: clamp(1.75rem, 4vw, 2.5rem);
+}
+
+.fleet-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+  margin-bottom: 1.5rem;
+}
+
+.fleet-tabs__btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  min-height: 2.65rem;
+  padding: 0.55rem 1.05rem;
+  border: 1px solid var(--line);
+  background: var(--black-soft);
+  color: var(--muted);
+  font-family: var(--font-display);
+  font-size: 0.95rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  transition: border-color 0.2s ease, color 0.2s ease, background 0.2s ease;
+}
+
+.fleet-tabs__btn em {
+  font-style: normal;
+  color: var(--orange);
+  opacity: 0.85;
+}
+
+.fleet-tabs__btn:hover {
+  color: #fff;
+  border-color: #ffffff47;
+}
+
+.fleet-tabs__btn.is-active {
+  color: #0a0b0f;
+  background: var(--orange);
+  border-color: var(--orange);
+}
+
+.fleet-tabs__btn.is-active em {
+  color: #0a0b0f;
 }
 
 .gallery-slider {

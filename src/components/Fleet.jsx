@@ -1,109 +1,45 @@
-import { useEffect, useState } from 'react'
-import { asset } from '../asset'
+import { useState } from 'react'
+import { BUS_PHOTOS, CAR_PHOTOS } from '../data/gallery'
+import PhotoGallery from './PhotoGallery'
 
-const PHOTOS = [
-  {
-    src: asset('images/transport/transport-09.jpg'),
-    alt: 'Flota vanów Foxrental',
-    caption: 'Busy dostawcze',
-  },
-  {
-    src: asset('images/transport/transport-06.jpg'),
-    alt: 'Van Foxrental na wynajem',
-    caption: 'Dostawcze',
-  },
-  {
-    src: asset('images/transport/transport-08.jpg'),
-    alt: 'Autolaweta Foxrental',
-    caption: 'Autolawety',
-  },
-  {
-    src: asset('images/bus-blue.jpg'),
-    alt: 'Bus osobowy Foxrental 8–9 miejsc',
-    caption: 'Busy 8–9 osobowe',
-  },
-  {
-    src: asset('images/transport/transport-03.jpg'),
-    alt: 'Samochód osobowy Foxrental',
-    caption: 'Osobowe',
-  },
-  {
-    src: asset('images/transport/transport-17.jpg'),
-    alt: 'Transport na lawecie',
-    caption: 'Transport',
-  },
+const TABS = [
+  { id: 'busy', label: 'Busy i dostawcze', photos: BUS_PHOTOS },
+  { id: 'osobowe', label: 'Auta osobowe', photos: CAR_PHOTOS },
 ]
 
 export default function Fleet() {
-  const [index, setIndex] = useState(0)
-
-  useEffect(() => {
-    const id = window.setInterval(() => {
-      setIndex((i) => (i + 1) % PHOTOS.length)
-    }, 4500)
-    return () => window.clearInterval(id)
-  }, [])
-
-  const active = PHOTOS[index]
+  const [tab, setTab] = useState('busy')
+  const active = TABS.find((item) => item.id === tab) ?? TABS[0]
 
   return (
     <section id="flota" className="section gallery pattern-dots pattern-dots--bl">
       <div className="container">
         <div className="gallery__intro reveal">
-          <p className="eyebrow">Flota</p>
-          <h2 className="section-title">Pojazdy gotowe do drogi</h2>
+          <p className="eyebrow">Flota · wynajem</p>
+          <h2 className="section-title">Busy i auta osobowe</h2>
           <p className="section-lead">
-            Busy, dostawcze, osobowe i autolawety. Wybrane kadry z floty Foxrental.
+            Osobno busy i dostawcze, osobno samochody osobowe. Kliknij kategorię, potem zdjęcie.
           </p>
         </div>
 
-        <div className="gallery-slider reveal reveal-delay-1">
-          <div className="gallery-slider__stage">
-            {PHOTOS.map((photo, i) => (
-              <figure
-                key={photo.src}
-                className={`gallery-slider__slide ${i === index ? 'is-active' : ''}`}
-              >
-                <img src={photo.src} alt={photo.alt} />
-              </figure>
-            ))}
+        <div className="fleet-tabs reveal" role="tablist" aria-label="Kategorie floty">
+          {TABS.map((item) => (
             <button
-              className="gallery-slider__arrow is-prev"
+              key={item.id}
               type="button"
-              aria-label="Poprzednie"
-              onClick={() => setIndex((i) => (i + PHOTOS.length - 1) % PHOTOS.length)}
+              role="tab"
+              aria-selected={tab === item.id}
+              className={`fleet-tabs__btn ${tab === item.id ? 'is-active' : ''}`}
+              onClick={() => setTab(item.id)}
             >
-              ‹
+              {item.label}
+              <em>{item.photos.length}</em>
             </button>
-            <button
-              className="gallery-slider__arrow is-next"
-              type="button"
-              aria-label="Następne"
-              onClick={() => setIndex((i) => (i + 1) % PHOTOS.length)}
-            >
-              ›
-            </button>
-          </div>
+          ))}
+        </div>
 
-          <div className="gallery-slider__bar">
-            <div className="gallery-slider__caption">
-              <strong>
-                {String(index + 1).padStart(2, '0')} / {String(PHOTOS.length).padStart(2, '0')}
-              </strong>
-              <span>{active.caption}</span>
-            </div>
-            <div className="gallery-slider__dots">
-              {PHOTOS.map((photo, i) => (
-                <button
-                  key={photo.src}
-                  type="button"
-                  aria-label={`Zdjęcie ${i + 1}`}
-                  className={i === index ? 'is-active' : ''}
-                  onClick={() => setIndex(i)}
-                />
-              ))}
-            </div>
-          </div>
+        <div className="reveal reveal-delay-1" role="tabpanel">
+          <PhotoGallery key={active.id} photos={active.photos} />
         </div>
       </div>
     </section>
