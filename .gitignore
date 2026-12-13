@@ -10,6 +10,7 @@ lerna-debug.log*
 node_modules
 dist
 dist-ssr
+foxrental-public_html.zip
 *.local
 
 # Editor directories and files

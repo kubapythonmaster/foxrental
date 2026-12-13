@@ -1,6 +1,6 @@
 import { asset } from '../asset'
 
-export default function Footer({ phone, phoneHref }) {
+export default function Footer({ phone, phoneHref, address, addressHref }) {
   return (
     <footer className="footer">
       <div className="container footer__inner">
@@ -37,6 +37,9 @@ export default function Footer({ phone, phoneHref }) {
             {phone}
           </a>
           <p>Jarosław Lisek</p>
+          <a href={addressHref} target="_blank" rel="noreferrer">
+            {address}
+          </a>
           <p>A2, S3, S5, S11</p>
         </div>
       </div>

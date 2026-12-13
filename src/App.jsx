@@ -13,6 +13,9 @@ import './App.css'
 
 const PHONE = '667 727 863'
 const PHONE_HREF = 'tel:+48667727863'
+const ADDRESS = 'ul. Stefana Wittmanna 35, Lwówek'
+const ADDRESS_HREF =
+  'https://maps.google.com/?q=ul.+Stefana+Wittmanna+35,+Lw%C3%B3wek'
 
 export default function App() {
   useReveal()
@@ -36,9 +39,19 @@ export default function App() {
         <Transport phoneHref={PHONE_HREF} />
         <MidCta phone={PHONE} phoneHref={PHONE_HREF} />
         <Faq />
-        <Contact phone={PHONE} phoneHref={PHONE_HREF} />
+        <Contact
+          phone={PHONE}
+          phoneHref={PHONE_HREF}
+          address={ADDRESS}
+          addressHref={ADDRESS_HREF}
+        />
       </main>
-      <Footer phone={PHONE} phoneHref={PHONE_HREF} />
+      <Footer
+        phone={PHONE}
+        phoneHref={PHONE_HREF}
+        address={ADDRESS}
+        addressHref={ADDRESS_HREF}
+      />
     </>
   )
 }

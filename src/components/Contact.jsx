@@ -1,6 +1,6 @@
 import { asset } from '../asset'
 
-export default function Contact({ phone, phoneHref }) {
+export default function Contact({ phone, phoneHref, address, addressHref }) {
   return (
     <section id="kontakt" className="section contact">
       <div className="contact__bg" aria-hidden="true">
@@ -25,6 +25,12 @@ export default function Contact({ phone, phoneHref }) {
             <li>
               <span>Osoba kontaktowa</span>
               <p>Jarosław Lisek</p>
+            </li>
+            <li>
+              <span>Adres</span>
+              <a href={addressHref} target="_blank" rel="noreferrer">
+                {address}
+              </a>
             </li>
           </ul>
         </div>
