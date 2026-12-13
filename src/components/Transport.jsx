@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react'
+import { createPortal } from 'react-dom'
 import { asset } from '../asset'
 
 const POINTS = [
@@ -50,12 +51,59 @@ export default function Transport({ phoneHref }) {
       if (event.key === 'ArrowLeft') setActive((i) => (i + PHOTOS.length - 1) % PHOTOS.length)
     }
     window.addEventListener('keydown', onKey)
+    const prev = document.body.style.overflow
     document.body.style.overflow = 'hidden'
     return () => {
       window.removeEventListener('keydown', onKey)
-      document.body.style.overflow = ''
+      document.body.style.overflow = prev
     }
   }, [active])
+
+  const lightbox =
+    active !== null
+      ? createPortal(
+          <div className="lightbox" role="dialog" aria-modal="true" aria-label="Podgląd transportu">
+            <button
+              className="lightbox-backdrop"
+              type="button"
+              aria-label="Zamknij"
+              onClick={() => setActive(null)}
+            />
+            <button className="lightbox-close" type="button" onClick={() => setActive(null)}>
+              Zamknij
+            </button>
+            <button
+              className="lightbox-nav prev"
+              type="button"
+              aria-label="Poprzednie"
+              onClick={() => setActive((i) => (i + PHOTOS.length - 1) % PHOTOS.length)}
+            >
+              ‹
+            </button>
+            <figure className="lightbox__figure">
+              <img
+                key={PHOTOS[active].src}
+                src={PHOTOS[active].src}
+                alt={PHOTOS[active].alt}
+                decoding="async"
+              />
+              <figcaption>
+                {String(active + 1).padStart(2, '0')} / {String(PHOTOS.length).padStart(2, '0')} —{' '}
+                {PHOTOS[active].caption}
+              </figcaption>
+            </figure>
+            <button
+              className="lightbox-nav next"
+              type="button"
+              aria-label="Następne"
+              onClick={() => setActive((i) => (i + 1) % PHOTOS.length)}
+            >
+              ›
+            </button>
+          </div>,
+          document.body,
+        )
+      : null
 
   return (
     <section id="transport" className="section transport pattern-dots pattern-dots--tr">
@@ -99,38 +147,7 @@ export default function Transport({ phoneHref }) {
           </a>
         </div>
       </div>
-
-      {active !== null && (
-        <div className="lightbox" role="dialog" aria-modal="true" aria-label="Podgląd transportu">
-          <button className="lightbox-close" type="button" onClick={() => setActive(null)}>
-            Zamknij
-          </button>
-          <button
-            className="lightbox-nav prev"
-            type="button"
-            aria-label="Poprzednie"
-            onClick={() => setActive((i) => (i + PHOTOS.length - 1) % PHOTOS.length)}
-          >
-            ‹
-          </button>
-          <figure>
-            <img src={PHOTOS[active].src} alt={PHOTOS[active].alt} />
-            <figcaption>
-              {String(active + 1).padStart(2, '0')} / {String(PHOTOS.length).padStart(2, '0')} —{' '}
-              {PHOTOS[active].caption}
-            </figcaption>
-          </figure>
-          <button
-            className="lightbox-nav next"
-            type="button"
-            aria-label="Następne"
-            onClick={() => setActive((i) => (i + 1) % PHOTOS.length)}
-          >
-            ›
-          </button>
-          <button className="lightbox-backdrop" type="button" aria-label="Zamknij" onClick={() => setActive(null)} />
-        </div>
-      )}
+      {lightbox}
     </section>
   )
 }
