@@ -1,6 +1,6 @@
 import { asset } from '../asset'
 
-/** Auta / maszyny na lawecie, zestawy transportowe */
+/** Tylko auta / maszyny na lawecie i zestawy transportowe */
 export const TRANSPORT_PHOTOS = [
   {
     src: asset('images/transport/transport-02.jpg'),
@@ -62,14 +62,29 @@ export const TRANSPORT_PHOTOS = [
     alt: 'Autolaweta Foxrental w trasie',
     caption: 'Transport PL–DE',
   },
+  {
+    src: asset('images/autolaweta-berlingo.jpg'),
+    alt: 'Autolaweta z Berlingo',
+    caption: 'Holowanie',
+  },
+  {
+    src: asset('images/autolaweta-sunset.jpg'),
+    alt: 'Autolaweta o zachodzie słońca',
+    caption: 'Autolaweta',
+  },
+  {
+    src: asset('images/hero/hero-laweta.jpg'),
+    alt: 'Autolaweta Foxrental',
+    caption: 'Laweta',
+  },
 ]
 
-/** Busy i dostawcze */
+/** Tylko busy i dostawcze — bez lawet i osobowych */
 export const BUS_PHOTOS = [
   {
     src: asset('images/transport/transport-04.jpg'),
     alt: 'Bus dostawczy Volkswagen Crafter Foxrental',
-    caption: 'Bus dostawczy',
+    caption: 'Crafter dostawczy',
   },
   {
     src: asset('images/transport/transport-09.jpg'),
@@ -92,13 +107,28 @@ export const BUS_PHOTOS = [
     caption: 'Dostawcze',
   },
   {
-    src: asset('images/kangoo-sunset.jpg'),
+    src: asset('images/hero/hero-vans.jpg'),
+    alt: 'Rząd busów Foxrental',
+    caption: 'Flota busów',
+  },
+  {
+    src: asset('images/kangoo-branded.jpg'),
     alt: 'Renault Kangoo Foxrental',
     caption: 'Kangoo',
   },
+  {
+    src: asset('images/kangoo-sunset.jpg'),
+    alt: 'Renault Kangoo o zachodzie słońca',
+    caption: 'Kangoo',
+  },
+  {
+    src: asset('images/hero/hero-kangoo.jpg'),
+    alt: 'Renault Kangoo na wynajem',
+    caption: 'Dostawcze mniejsze',
+  },
 ]
 
-/** Samochody osobowe */
+/** Tylko samochody osobowe — bez busów i lawet */
 export const CAR_PHOTOS = [
   {
     src: asset('images/transport/transport-06.jpg'),
@@ -128,6 +158,16 @@ export const CAR_PHOTOS = [
   {
     src: asset('images/hero/hero-focus.jpg'),
     alt: 'Ford Focus na wynajem',
+    caption: 'Focus',
+  },
+  {
+    src: asset('images/hero/hero-cars.jpg'),
+    alt: 'Samochody osobowe Foxrental',
     caption: 'Osobowe',
+  },
+  {
+    src: asset('images/cars-grass.jpg'),
+    alt: 'Flota osobowa Foxrental',
+    caption: 'Flota osobowa',
   },
 ]
