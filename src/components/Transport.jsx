@@ -114,7 +114,7 @@ export default function Transport({ phoneHref }) {
             <button
               key={item.src}
               type="button"
-              className={`transport__card transport__card--${(index % 6) + 1}`}
+              className="transport__card"
               onClick={() => setActive(index)}
             >
               <img src={item.src} alt={item.alt} loading="lazy" decoding="async" />

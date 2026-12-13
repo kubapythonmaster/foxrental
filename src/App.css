@@ -909,7 +909,7 @@
 
 .transport__grid {
   display: grid;
-  grid-template-columns: repeat(12, 1fr);
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 280px), 1fr));
   gap: 0.75rem;
 }
 
@@ -918,17 +918,19 @@
   overflow: hidden;
   border: 0;
   padding: 0;
-  min-height: 200px;
+  aspect-ratio: 4 / 3;
+  min-height: 220px;
   cursor: zoom-in;
   isolation: isolate;
-  background: var(--black);
+  background: var(--black-soft);
 }
 
 .transport__card img {
   width: 100%;
   height: 100%;
-  object-fit: cover;
-  transition: transform 0.35s ease;
+  object-fit: contain;
+  object-position: center;
+  transition: opacity 0.35s ease;
   will-change: auto;
 }
 
@@ -956,21 +958,7 @@
 }
 
 .transport__card:hover img {
-  transform: scale(1.05);
-}
-
-.transport__card--1,
-.transport__card--2 {
-  grid-column: span 6;
-  min-height: 280px;
-}
-
-.transport__card--3,
-.transport__card--4,
-.transport__card--5,
-.transport__card--6 {
-  grid-column: span 3;
-  min-height: 210px;
+  opacity: 0.92;
 }
 
 .transport__cta {
@@ -1063,34 +1051,11 @@
   .transport__points {
     grid-template-columns: 1fr 1fr;
   }
-
-  .transport__card--1,
-  .transport__card--2 {
-    grid-column: span 6;
-    min-height: 240px;
-  }
-
-  .transport__card--3,
-  .transport__card--4,
-  .transport__card--5,
-  .transport__card--6 {
-    grid-column: span 6;
-  }
 }
 
 @media (width <= 640px) {
   .transport__points {
     grid-template-columns: 1fr;
-  }
-
-  .transport__card--1,
-  .transport__card--2,
-  .transport__card--3,
-  .transport__card--4,
-  .transport__card--5,
-  .transport__card--6 {
-    grid-column: span 12;
-    min-height: 210px;
   }
 
   .transport__cta .btn {
@@ -1191,7 +1156,8 @@
 }
 
 .gallery-slider__slide img {
-  object-fit: cover;
+  object-fit: contain;
+  object-position: center;
   width: 100%;
   height: 100%;
 }
